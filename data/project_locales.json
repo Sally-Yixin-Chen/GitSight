@@ -361,5 +361,8 @@
   },
   "stablyai/orca": {
     "description": "Orca允许您使用自己的订阅运行一组编码代理（例如Claude Code、Codex）。可在桌面、移动和远程运行时使用。"
+  },
+  "JuliusBrussee/caveman": {
+    "description": "为什么用很多代币，却用很少的代币。编码代理的技能+本地代理：更短的答案，更小的工具输出，每个原始可恢复。"
   }
 }
