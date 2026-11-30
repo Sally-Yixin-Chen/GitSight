@@ -364,5 +364,8 @@
   },
   "JuliusBrussee/caveman": {
     "description": "为什么用很多代币，却用很少的代币。编码代理的技能+本地代理：更短的答案，更小的工具输出，每个原始可恢复。"
+  },
+  "Leonxlnx/taste-skill": {
+    "description": "赋予编码代理品味的代理技能：艺术指导、参考图像和浏览器检查，而不是通用的AI页面"
   }
 }
