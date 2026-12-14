@@ -367,5 +367,11 @@
   },
   "Leonxlnx/taste-skill": {
     "description": "赋予编码代理品味的代理技能：艺术指导、参考图像和浏览器检查，而不是通用的AI页面"
+  },
+  "debpalash/VoiceStudio": {
+    "description": "VoiceStudio是ElevenLabs的一个开源、完全本地化的替代品——646种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物创作。"
+  },
+  "pbakaus/impeccable": {
+    "description": "您的编码代理的设计词汇表。以优雅和大胆的方式驾驶，以批评和审计的方式进行审查，在AI发货前抓住它。"
   }
 }
